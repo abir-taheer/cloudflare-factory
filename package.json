@@ -29,24 +29,24 @@
   "dependencies": {
     "@effect/platform-node": "4.0.0-rc.112",
     "effect": "4.0.0-rc.112",
-    "zod": "4.5.4"
+    "zod": "4.6.7"
   },
   "devDependencies": {
-    "@aws-sdk/client-s3": "3.1127.0",
-    "@cloudflare/workers-types": "5.20260907.1",
-    "@playwright/test": "1.63.0",
-    "@types/node": "24.13.3",
+    "@aws-sdk/client-s3": "3.1184.0",
+    "@cloudflare/workers-types": "5.20261202.1",
+    "@playwright/test": "1.65.2",
+    "@types/node": "24.19.4",
     "esbuild": "0.28.2",
-    "oxlint": "1.81.0",
-    "oxlint-tsgolint": "7.0.2001",
-    "prettier": "3.9.6",
-    "react-doctor": "0.9.13",
-    "tsx": "4.23.13",
+    "oxlint": "1.96.0",
+    "oxlint-tsgolint": "7.0.2009",
+    "prettier": "3.10.2",
+    "react-doctor": "0.9.23",
+    "tsx": "4.23.15",
     "typescript": "6.0.3",
-    "wrangler": "4.129.0"
+    "wrangler": "4.171.0"
   },
   "overrides": {
     "redis": "6.2.1",
-    "@cloudflare/workers-types": "5.20260907.1"
+    "@cloudflare/workers-types": "5.20261202.1"
   }
 }
